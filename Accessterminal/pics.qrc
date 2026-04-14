@@ -1,0 +1,19 @@
+<RCC>
+    <qresource prefix="/">
+        <file>pics/unlock.png</file>
+        <file>pics/poweron.png</file>
+        <file>pics/poweroff.png</file>
+        <file>pics/noface.png</file>
+        <file>pics/nocall.png</file>
+        <file>pics/lock.png</file>
+        <file>pics/lianxi2.png</file>
+        <file>pics/lianxi1.png</file>
+        <file>pics/finger1.png</file>
+        <file>pics/figer2.png</file>
+        <file>pics/face.png</file>
+        <file>pics/call.png</file>
+        <file>pics/campics.png</file>
+        <file>pics/background.png</file>
+        <file>pics/campics2.png</file>
+    </qresource>
+</RCC>
